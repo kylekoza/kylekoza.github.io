@@ -49,7 +49,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-family: var(--serif);
   font-variation-settings: "SOFT" 100;
   font-weight: 400;
@@ -260,6 +260,23 @@ a { color: inherit; }
 .paper-links a { font-weight: 600; text-underline-offset: 0.3em; text-decoration-thickness: 1.5px; }
 .paper-links a:hover { text-decoration-thickness: 3px; }
 
+.advisories { margin-top: clamp(4rem, 8vw, 7rem); }
+.advisories > h3 { font-size: clamp(1.9rem, 3vw, 2.5rem); margin-bottom: 1.6rem; }
+.advisories ul { list-style: none; border-bottom: 1px solid color-mix(in srgb, var(--bone) 40%, transparent); }
+
+.advisories li {
+  display: grid;
+  grid-template-columns: 11rem 1fr auto;
+  gap: 0.6rem 2rem;
+  align-items: start;
+  padding: 1.6rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--bone) 40%, transparent);
+}
+
+.advisories h4 { font-size: 1.5rem; }
+.advisories h4 + p { margin-top: 0.4rem; max-width: 60ch; }
+.soon { font-weight: 600; font-size: 0.95rem; padding: 0.25rem 0.9rem; border-radius: 999px; background: var(--ochre); color: var(--loam); }
+
 /* ---------- Games ---------- */
 
 .fun-head { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; align-items: end; }
@@ -352,6 +369,8 @@ a { color: inherit; }
   .games { grid-template-columns: 1fr; }
   .game, .game-wide { grid-column: auto; }
   .hobbies { grid-template-columns: 1fr; }
+  .advisories li { grid-template-columns: 1fr; }
+  .soon { justify-self: start; margin-top: 0.4rem; }
 }
 
 /* ---------- Print ---------- */
@@ -361,7 +380,7 @@ a { color: inherit; }
 
   body { font-size: 10.5pt; line-height: 1.45; background: #fff; }
 
-  .nav, .actions, .plant, .ground, .taproot, .roots, .sheet, #fun, #beyond, #contact { display: none; }
+  .nav, .actions, .plant, .ground, .taproot, .roots, .sheet, .soon, #fun, #beyond, #contact { display: none; }
 
   .wrap { width: 100%; }
   .hero { background: none; }
