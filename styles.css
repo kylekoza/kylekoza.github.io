@@ -284,6 +284,15 @@ a { color: inherit; }
 .advisories h4 + p { margin-top: 0.4rem; max-width: 60ch; }
 .soon { font-weight: 600; font-size: 0.95rem; padding: 0.25rem 0.9rem; border-radius: 999px; background: var(--ochre); color: var(--loam); }
 
+/* ---------- Book ---------- */
+
+.night { padding: var(--band) 0; }
+.book { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 3rem clamp(2.5rem, 7vw, 6rem); align-items: center; }
+.book img { width: 100%; height: auto; border-radius: 3px 6px 6px 3px; box-shadow: 0 0 0 1px rgba(244, 233, 213, 0.12), 0 30px 60px -10px rgba(0, 0, 0, 0.7); }
+.book p { max-width: 58ch; margin-top: 1.2rem; }
+.book .book-lede { font-size: clamp(1.15rem, 1.7vw, 1.35rem); margin-top: 1.8rem; }
+.book .fine { font-size: 0.95rem; opacity: 0.8; }
+
 /* ---------- Games ---------- */
 
 .fun-head { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 3rem; align-items: end; }
@@ -402,6 +411,8 @@ a { color: inherit; }
   .paper:nth-child(even) .sheet { order: 0; }
   .sheet { height: 260px; width: 82%; }
 
+  .book { grid-template-columns: 1fr; }
+  .book img { width: min(68%, 300px); }
   .games { grid-template-columns: 1fr; }
   .game, .game-wide { grid-column: auto; }
   .hobbies { grid-template-columns: 1fr; }
@@ -426,7 +437,10 @@ a { color: inherit; }
   .hero h1 span { display: inline; }
   .hero-lede { font-size: 12pt; margin: 0.6rem 0 0; }
 
-  .now, .sand, .clay { padding: 1rem 0; }
+  .now, .sand, .clay, .night { padding: 1rem 0; }
+  .book { display: block; break-inside: avoid; }
+  .book img { display: none; }
+  .book p { max-width: none; margin-top: 0.5rem; }
   .now-head { padding: 0 0 0.8rem; }
   .now-head h2, .section-title { font-size: 18pt; width: auto; }
   .now-head p { font-size: inherit; width: auto; margin-top: 0.5rem; }
